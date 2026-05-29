@@ -1,7 +1,5 @@
 # crypto_volatility_regime_strategy
 
-Crypto Volatility-Regime Trading Strategy
-
 Overview
 - Developed a systematic cryptocurrency trading strategy combining mean reversion and momentum signals.
 - Mean reversion applied during high-volatility regimes.
